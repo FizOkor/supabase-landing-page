@@ -28,7 +28,7 @@ export const HeroSection = () => {
           </HeroTitle>
 
           <HerosubTitle className="my-3 lg:mb-0">
-            Supabase is an open source Firebase alternative.
+            Supabase is the Postgres development platform.
             <br className="hidden md:block" />
             Start your project with a Postgres database, Authentication, instant
             APIs, Edge <br className="hidden md:block" /> Functions, Realtime

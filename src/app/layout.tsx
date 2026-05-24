@@ -3,22 +3,36 @@ import { Geist, Geist_Mono, Inter } from "next/font/google";
 import localFont from 'next/font/local'
 import "./globals.css";
 
-const circularFont = localFont({
-  src: './fonts/CircularStd-Book.otf',
-  weight: '400',
-  style: 'normal',
-  variable: '--font-circular',
+const customFont = localFont({
+  src: [
+     {
+      path: './fonts/CircularStd-Light.otf',
+      weight: '300',
+      style: 'normal',
+    },
+    {
+      path: './fonts/CustomFont-Book.woff2',
+      weight: '400',
+      style: 'normal',
+    },
+    {
+      path: './fonts/CustomFont-Medium.woff2',
+      weight: '500',
+      style: 'normal',
+    },
+    {
+      path: './fonts/CircularStd-Bold.otf',
+      weight: '700',
+      style: 'normal',
+    },
+    {
+      path: './fonts/CircularStd-BoldItalic.otf',
+      weight: '700',
+      style: 'italic',
+    },
+  ],
+  variable: '--custom-font',
   display: 'swap',
-});
-
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
 });
 
 export const metadata: Metadata = {
@@ -32,9 +46,9 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" className={customFont.variable}>
       <body
-        className={`${circularFont.variable} font-circular antialiased selection:bg-brand selection:text-secondary-color`}
+        className={`antialiased selection:bg-brand selection:text-secondary-color`}
       >
         {children}
       </body>

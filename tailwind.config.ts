@@ -21,11 +21,8 @@ export default {
 
     extend: {
       fontFamily: {
-        circular: [
-          "var(--font-circular)",
-          "custom-font",
-          "Helvetica Neue",
-          "Helvetica",
+        custom: [
+          "var(--custom-font)",
           "Arial",
           "sans-serif",
         ],

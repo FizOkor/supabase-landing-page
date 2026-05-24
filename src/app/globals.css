@@ -8,7 +8,7 @@
   }
 
   html {
-    @apply bg-background font-sans text-offWhite;
+    @apply bg-background font-custom text-offWhite;
     font-size: 62.5%;
   }
 

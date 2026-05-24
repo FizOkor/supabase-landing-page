@@ -54,7 +54,7 @@ export const Header = () => {
                 onMouseLeave={() => setActiveIdx(null)}
               >
                 <ul className="group">
-                  <li className="text-sm hover:text-green transition-colors flex items-center gap-1">
+                  <li className="text-sm font-medium hover:text-green transition-colors flex items-center gap-1">
                     <p>{link.title}</p>
                     {link.megaMenu && (
                       <ChevronDown
